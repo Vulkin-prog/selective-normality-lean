@@ -1,0 +1,25 @@
+{
+  "id": 23318326,
+  "title": "Selective normality and algebraic rigidity of multiplicative traces",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.23318326",
+  "conceptdoi": "10.5281/zenodo.23318325",
+  "publication_date": "2026-10-12",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "N2_sources_avec_DOI_P3_2026-09-28.zip",
+      "url": "https://zenodo.org/api/records/23318326/files/N2_sources_avec_DOI_P3_2026-09-28.zip/content",
+      "size": 3142967,
+      "checksum": "md5:d3a9b2c9fdb9e993f86360aa3b5d84c9",
+      "sha256": "1178e45d7570c68a2780fff0757cd5b80044fcf526363f8e72b23f4885652876"
+    },
+    {
+      "filename": "selective_normality_algebraic_rigidity_doi_en.pdf",
+      "url": "https://zenodo.org/api/records/23318326/files/selective_normality_algebraic_rigidity_doi_en.pdf/content",
+      "size": 1715366,
+      "checksum": "md5:7df78c419f612c732a3397a04f8b6340",
+      "sha256": "00c35fb05bb89fe9cde6caae5795932d17f276bf666e9edf3e1bbb293c761164"
+    }
+  ]
+}

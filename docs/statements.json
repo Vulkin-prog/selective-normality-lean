@@ -1,0 +1,494 @@
+[
+  {
+    "env": "theorem",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/01_introduction.tex",
+    "start": 47,
+    "end": 69,
+    "labels": [
+      "thm:quadratic-intro",
+      "eq:all-norms",
+      "eq:intro-coupling"
+    ],
+    "caption": "Two norms intact, one trace normal",
+    "refs": [
+      "eq:prefix"
+    ],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 3,
+    "number": "Theorem 1.1",
+    "sha256": "90f13d66bf21079fe3086c12a6e87af0cbc0e7136f95ae142e7dac7ec89f2c3a"
+  },
+  {
+    "env": "theorem",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/01_introduction.tex",
+    "start": 80,
+    "end": 102,
+    "labels": [
+      "thm:classification",
+      "eq:frozen-polynomial",
+      "eq:universal-rate"
+    ],
+    "caption": "Algebraic dichotomy and common completion",
+    "refs": [
+      "eq:all-norms"
+    ],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 3,
+    "number": "Theorem 1.2",
+    "sha256": "ea27bf8084fc3923ec69294309aa3ac29548e6d0c1590e21303a5d9de4e410db"
+  },
+  {
+    "env": "lemma",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/02_fibres.tex",
+    "start": 20,
+    "end": 22,
+    "labels": [
+      "lem:fibre"
+    ],
+    "caption": "Exact fibre",
+    "refs": [
+      "eq:prefix"
+    ],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 7,
+    "number": "Lemma 2.1",
+    "sha256": "2684b1b764db245cb546ccad07f0a77e748b8a9191b3a4feb6e80c113f5db1e7"
+  },
+  {
+    "env": "proposition",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/02_fibres.tex",
+    "start": 40,
+    "end": 46,
+    "labels": [
+      "prop:norm-factor",
+      "eq:polynomial-norm"
+    ],
+    "caption": "Norm factorisation",
+    "refs": [
+      "eq:frozen-polynomial"
+    ],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 7,
+    "number": "Proposition 2.2",
+    "sha256": "1e5598da174f1ddedaf997c03439cc795c39b599b2b40a123b17af038fad1cee"
+  },
+  {
+    "env": "lemma",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/02_fibres.tex",
+    "start": 67,
+    "end": 73,
+    "labels": [
+      "lem:fixed-points",
+      "eq:fixed-point-identity"
+    ],
+    "caption": "Fixed points above an abelian quotient",
+    "refs": [],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 8,
+    "number": "Lemma 2.3",
+    "sha256": "8ba29ebacade0e0ec3b9c714192a0713fc4a8cc895595cb0572b0681018d6a8f"
+  },
+  {
+    "env": "proposition",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/02_fibres.tex",
+    "start": 91,
+    "end": 106,
+    "labels": [
+      "prop:kappa",
+      "eq:root-mertens",
+      "eq:kappa"
+    ],
+    "caption": "Root-weighted coefficient",
+    "refs": [],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 9,
+    "number": "Proposition 2.4",
+    "sha256": "ff3d72d24abf5618ca6a6287e5cf57e00ac60ac8b95ecd944cce0f8931487402"
+  },
+  {
+    "env": "lemma",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/03_moments.tex",
+    "start": 14,
+    "end": 30,
+    "labels": [
+      "lem:moment-local",
+      "eq:moment-count",
+      "eq:local-density",
+      "eq:local-bounds"
+    ],
+    "caption": "The moment and its forbidden local event",
+    "refs": [],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 10,
+    "number": "Lemma 3.1",
+    "sha256": "c8fe43224eb3a9331ec3e4905e04fb4c1928efb721952ae0a8829786ee6f7685"
+  },
+  {
+    "env": "lemma",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/03_moments.tex",
+    "start": 108,
+    "end": 115,
+    "labels": [
+      "lem:growing-bound",
+      "eq:growing-bound"
+    ],
+    "caption": "A bound uniform in the even moment order",
+    "refs": [],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 12,
+    "number": "Lemma 3.2",
+    "sha256": "19fa659147f8a602d63576f90ef6031606315698675a8ac8ed3e4c905570c6cc"
+  },
+  {
+    "env": "lemma",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/04_availability.tex",
+    "start": 19,
+    "end": 24,
+    "labels": [
+      "lem:vanishing-norm",
+      "eq:bj"
+    ],
+    "caption": "Vanishing moment norm",
+    "refs": [
+      "eq:WP"
+    ],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 14,
+    "number": "Lemma 4.1",
+    "sha256": "f62114100c2082c0d0e3b70a758b0dc753b4ee61d1a958d3cc34af3ac551a02e"
+  },
+  {
+    "env": "proposition",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/04_availability.tex",
+    "start": 40,
+    "end": 46,
+    "labels": [
+      "prop:as",
+      "eq:weighted-as"
+    ],
+    "caption": "One realisation at every size",
+    "refs": [
+      "eq:WP"
+    ],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 14,
+    "number": "Proposition 4.2",
+    "sha256": "559d4f72d54fb1c0df52370f86182116be9d316fa20f7a5628e5702830c3c881"
+  },
+  {
+    "env": "corollary",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/04_availability.tex",
+    "start": 117,
+    "end": 124,
+    "labels": [
+      "cor:full-rate"
+    ],
+    "caption": "Fixed-order rates",
+    "refs": [
+      "eq:kappa-general"
+    ],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 16,
+    "number": "Corollary 4.3",
+    "sha256": "81e7631b0e7b2f3da2a950211b9a082261d49ee82c9252aed58baf3c4e589373"
+  },
+  {
+    "env": "proposition",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/05_selection.tex",
+    "start": 66,
+    "end": 72,
+    "labels": [
+      "prop:selector",
+      "eq:potential-bound"
+    ],
+    "caption": "Irrevocable computable selection",
+    "refs": [],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 18,
+    "number": "Proposition 5.1",
+    "sha256": "838957bb45bbb2ed253798d5ba30b69215e90003ad7c20c06660e2e9bfbc31b7"
+  },
+  {
+    "env": "proposition",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/05_selection.tex",
+    "start": 129,
+    "end": 135,
+    "labels": [
+      "prop:actual-cost"
+    ],
+    "caption": "Infinite harmonic cost of the actual changes",
+    "refs": [
+      "eq:integer-disagreement"
+    ],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 20,
+    "number": "Proposition 5.2",
+    "sha256": "b1d97ffed85bbf39ac005e458c4cb38b85a467e541d5f283d708037650eb7d4f"
+  },
+  {
+    "env": "proposition",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/06_sparse.tex",
+    "start": 26,
+    "end": 34,
+    "labels": [
+      "prop:iterated-reservoir",
+      "eq:iter-count",
+      "eq:iter-mass"
+    ],
+    "caption": "Counting, harmonic mass and availability",
+    "refs": [
+      "eq:A"
+    ],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 21,
+    "number": "Proposition 6.1",
+    "sha256": "e865a6c2583a23a287a6a9b0894672e43d55d6f7f438fe6ca3ec91f684a79591"
+  },
+  {
+    "env": "corollary",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/06_sparse.tex",
+    "start": 71,
+    "end": 79,
+    "labels": [
+      "cor:iterated-rate",
+      "eq:iter-rate"
+    ],
+    "caption": "Fixed-depth sparse completion",
+    "refs": [],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 22,
+    "number": "Corollary 6.2",
+    "sha256": "33c36a48ed2deadd5e51af12646c54b589c7133a537e931a51a1a0714aa3b04f"
+  },
+  {
+    "env": "lemma",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/07_universal.tex",
+    "start": 33,
+    "end": 41,
+    "labels": [
+      "lem:thinning",
+      "eq:thinning-discrepancy"
+    ],
+    "caption": "Root-weighted thinning discrepancy",
+    "refs": [],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 23,
+    "number": "Lemma 7.1",
+    "sha256": "5c72a304fdce7a773bd8e746ef2b41ead4eb7ea0c21cb4bbdd37d0253f00aeb0"
+  },
+  {
+    "env": "proposition",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/07_universal.tex",
+    "start": 46,
+    "end": 53,
+    "labels": [
+      "prop:universal-E",
+      "eq:strong-WP"
+    ],
+    "caption": "Properties of the common support",
+    "refs": [
+      "eq:WP"
+    ],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 23,
+    "number": "Proposition 7.2",
+    "sha256": "acb4222ff539e1eb2c3469475212d6f05ff268c170eabfffcc8726b45e141c0d"
+  },
+  {
+    "env": "corollary",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/07_universal.tex",
+    "start": 113,
+    "end": 119,
+    "labels": [
+      "cor:product-channel"
+    ],
+    "caption": "The finite polynomial channel",
+    "refs": [],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 25,
+    "number": "Corollary 7.3",
+    "sha256": "7eb660760cbb10c732bedf94e852dd2c03463009292a156cd4e0229e5badf0cf"
+  },
+  {
+    "env": "theorem",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/08_obstruction.tex",
+    "start": 12,
+    "end": 29,
+    "labels": [
+      "thm:bad-reservoir",
+      "eq:bad-reservoir-size",
+      "eq:bad-source-close",
+      "eq:bad-oscillation"
+    ],
+    "caption": "A reservoir without a convergent completion",
+    "refs": [],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 26,
+    "number": "Theorem 8.1",
+    "sha256": "4d3e8656c72e7815c962cde9ea6cb1f64603d85314ab0a8410bed909e0717838"
+  },
+  {
+    "env": "proposition",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/08_obstruction.tex",
+    "start": 34,
+    "end": 42,
+    "labels": [
+      "prop:probability-only",
+      "eq:prob-tv"
+    ],
+    "caption": "What harmonic divergence alone gives",
+    "refs": [],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 26,
+    "number": "Proposition 8.2",
+    "sha256": "3841f7ef51b68d1c05c001d960e1df6551efdb307eea993fe1cb07a48db80b99"
+  },
+  {
+    "env": "lemma",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/08_obstruction.tex",
+    "start": 73,
+    "end": 80,
+    "labels": [
+      "lem:private",
+      "eq:private-count"
+    ],
+    "caption": "A supply of private large prime factors",
+    "refs": [],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 27,
+    "number": "Lemma 8.3",
+    "sha256": "00a20ead60b61af4f18bb8f116726ba38a1d7bb85f3be3b895f38c896d5b28ae"
+  },
+  {
+    "env": "corollary",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/08_obstruction.tex",
+    "start": 195,
+    "end": 197,
+    "labels": [
+      "cor:bad-robust"
+    ],
+    "caption": "",
+    "refs": [
+      "thm:bad-reservoir",
+      "eq:bad-oscillation"
+    ],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 30,
+    "number": "Corollary 8.4",
+    "sha256": "ed4ae9ec2e5804e57fc58e85da1ca8693efe653fd6205e0d8240dea4ce2eea69"
+  },
+  {
+    "env": "proposition",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/09_collective.tex",
+    "start": 10,
+    "end": 19,
+    "labels": [
+      "prop:collective-fibre",
+      "eq:fourth-norm"
+    ],
+    "caption": "A collective norm constraint",
+    "refs": [
+      "eq:collective-triple"
+    ],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 31,
+    "number": "Proposition 9.1",
+    "sha256": "d2f75b7048d1374fad042bd760ae0ac585ff9d1953b63b92c8c043c44be3829b"
+  },
+  {
+    "env": "theorem",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/09_collective.tex",
+    "start": 66,
+    "end": 78,
+    "labels": [
+      "thm:descent-certificates",
+      "eq:certificate-general",
+      "eq:certificate-bounds"
+    ],
+    "caption": "Descent certificates",
+    "refs": [],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 32,
+    "number": "Theorem 9.2",
+    "sha256": "d2c63b37de33b42ea04e8715e11482dcba978fecc7f06cde2102dfd07e434932"
+  },
+  {
+    "env": "theorem",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/09_collective.tex",
+    "start": 113,
+    "end": 119,
+    "labels": [
+      "thm:functional",
+      "eq:no-recipe"
+    ],
+    "caption": "A functional obstruction",
+    "refs": [],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 33,
+    "number": "Theorem 9.3",
+    "sha256": "6b792337f4917d31725e07f0b9d2e5f38ea889ecdf97164991b408905ad628c1"
+  },
+  {
+    "env": "corollary",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/09_collective.tex",
+    "start": 132,
+    "end": 134,
+    "labels": [
+      "cor:functional-independent"
+    ],
+    "caption": "Infinitely many independent functional classes",
+    "refs": [],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 33,
+    "number": "Corollary 9.4",
+    "sha256": "3c54451b9a9ad4f8ff08a74ed3c0d15c19e17095d0600c1b2757c66394e884d0"
+  },
+  {
+    "env": "lemma",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/10_families.tex",
+    "start": 14,
+    "end": 20,
+    "labels": [
+      "lem:general-fibre",
+      "eq:general-free"
+    ],
+    "caption": "Exact general fibre",
+    "refs": [],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 34,
+    "number": "Lemma 10.1",
+    "sha256": "d6381146ce588fa0efd87dc1cb76ad0dd564d34f3d4a9dd4ed747a46a8080357"
+  },
+  {
+    "env": "proposition",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/10_families.tex",
+    "start": 41,
+    "end": 43,
+    "labels": [
+      "prop:odd-closure"
+    ],
+    "caption": "All norms in the odd closure are protected",
+    "refs": [],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 34,
+    "number": "Proposition 10.2",
+    "sha256": "79722ac942e618eb09441dabe6b8005981a4c978b4b8a3c8da27b6f9546a51a3"
+  },
+  {
+    "env": "theorem",
+    "source": "N2_source_package_doi_P3_2026-09-28/sections/10_families.tex",
+    "start": 57,
+    "end": 65,
+    "labels": [
+      "thm:general-classification"
+    ],
+    "caption": "Polynomial dichotomy for a finite family",
+    "refs": [
+      "eq:general-prefix"
+    ],
+    "pdf": "selective_normality_algebraic_rigidity_doi_en.pdf",
+    "page": 35,
+    "number": "Theorem 10.3",
+    "sha256": "ca2b67d35cf35708cf6d5d5900ade448de9c7d0698403fad9b5b9fb8815617fe"
+  }
+]
