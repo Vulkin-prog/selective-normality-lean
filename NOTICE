@@ -1,0 +1,18 @@
+Selective normality and algebraic rigidity of multiplicative traces
+Brice Pouly
+
+The mathematical source is https://doi.org/10.5281/zenodo.23318326
+by Brice Pouly, under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Statements have been translated to Lean. The original article is unchanged.
+
+Adapted from Brice Pouly, under Apache-2.0
+https://github.com/Vulkin-prog/sparse-prime-surgery-lean/tree/d0a39b93dac453718c332e159e683f47decd93b4
+Namespace and imports changed. See docs/reuse.json for all 3 files.
+
+Adapted from Brice Pouly, under Apache-2.0
+https://github.com/Vulkin-prog/bernoulli-liouville-systems-lean/tree/d73f9f95ed22ead6939b90484bc8a2a03a5e50af
+Namespace and imports changed. See docs/reuse.json for all 1 files.
+
+In Reserve.lean the first-power bound follows Mertens.lean in the same sparse surgery revision.
+
+The software in this repository is distributed under Apache-2.0.

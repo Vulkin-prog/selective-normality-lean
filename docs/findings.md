@@ -1,7 +1,42 @@
-# Research log
+# Research log and proof boundaries
 
-## Edition under study
+This is one partial development of [Zenodo 23318326](https://doi.org/10.5281/zenodo.23318326). The [29 source entries](concordance.md) are fixed to their archived TeX spans and PDF pages. [Challenge](../Challenge.lean) gives the precise statements under comparison. The paper has not been revised.
 
-[Zenodo 23318326](https://doi.org/10.5281/zenodo.23318326). The [statement index](concordance.md) fixes the source locations. The program in `scripts/check_sources.py` verified the SHA-256 digest of every file in the release and the 29 indexed TeX spans.
+## Changes supported by proofs
 
-No mathematical correction is inferred from this source check.
+* **Theorem 8.1.** Replace the comparison with a single earlier mean by countably many forbidden intervals. The oscillation is at least **one**, twice the printed lower bound. One schedule and one source transformation work on **all three traces**. The free set can be taken inside any prescribed parent set of primes of divergent reciprocal mass. The sparse specialization gives the explicit eventual upper bound $13x/(\log x\log\log x)$ for integral $x$. The choice of the protected pair still depends on the exclusive class. The construction can be made arbitrarily close to the given base, uniformly in the base. It leaves the values at the free primes untouched.
+* **Corollary 8.4.** Counts $o(\sqrt x)$ for the additional prime set suffice. Neither the limiting source nor the calendar depends on this set. The proof separates the root count per complete period from the last incomplete period. It telescopes the reciprocal tail by rank. The condition printed in the paper implies the new one by `half_implies_small`.
+* **Lemma 8.3.** A factorial comparison works even at the exceptional prime two. It uses Mathlib’s prime number theorem on two fixed classes modulo eight and the total prime count. The cutoff can be $o(N\log N)$ and the discarded prefix $o(N)$. Privacy, uniqueness and valuation one hold above $2N+2$. The threshold for the count alone can be smaller.
+* **Section 9.** The solver delivers distinct labels with $4^{|C|}\le 2m$, keeping the original height bound. Equality at $m=2$ proves sharpness of the multiplier for this base. No claim of shortest certificates is made. The numerical identity holds at every rational argument. The functional obstruction holds for every nonempty finite set of distinct rational translates.
+* **Polynomial norms.** Linear algebra in the full quotient ring gives a normalized representation of half degree. The square condition in that ring is sufficient even for repeated factors. It is also necessary for squarefree monic inputs. The example $T^2$ shows why the converse cannot be applied indiscriminately.
+* **Lemmas 2.3, 7.1 and 10.1.** The coset count only needs the target element to commute with the image. Weighted rank errors on arbitrary intervals cost $(1-1/j)/Y_j$ per unit of root weight per class. The constant for general decreasing weights is attained. The general fibre only requires $B\ge2$ and $|e|\le B$ for each nonsquare integer $e$.
+
+## Statement coverage
+
+| Source | Proofs and limits |
+|---|---|
+| Theorems 1.1 and 1.2 | The protected fibres and frozen branch are proved. Construction of a source with all the specified marked laws is open in this development. The obstruction theorem concerns a deliberately thinned set. |
+| Lemma 2.1 | `pair_fibre`, `pair_norm` and `original_unique`. Positive trace values use arbitrary integer arguments. Rational signs use numerator and denominator. |
+| Proposition 2.2 | `approximate`, `norm_factor`, `pair_frozen`, `factor_iff` and `repeated_example`. The root field of a monic irreducible rational polynomial is represented by `AdjoinRoot`. Containment of the indicated quadratic field is expressed by a square root of its defining nonsquare in this algebra. |
+| Lemma 2.3 and Proposition 2.4 | `central_count` and `fixed_points` prove the group identity. The application to root counts still needs the Frobenius correspondence and the harmonic Chebotarev theorem. The fixed-modulus prime number theorem used for Lemma 8.3 does not provide these for arbitrary polynomials. |
+| Lemmas 3.1, 3.2, 4.1, Proposition 4.2 and Corollary 4.3 | Open. One needs the local valuation-one obstruction, uniformity as the order varies and a summable selection on all sizes. The deterministic prime counts proved here cannot supply that uniformity. |
+| Propositions 5.1 and 5.2 | Open. The calendar formalized for Section 8 serves a different objective. In particular its finite modulus does not prove the conditional-expectation algorithm. A separate proof of the necessity of infinite expenditure would remove one negative prime at a time from a zero-mean quotient, then estimate the remaining tail by divisibility. |
+| Proposition 6.1 and Corollary 6.2 | `sparse_test`, `sparse_rich` and `sparse_bound` prove a different depth-one construction suitable for Theorem 8.1. The asymptotics for the printed iterated rank sequence and its availability estimate remain open. |
+| Lemma 7.1 | `rank_error` uses arbitrary starting offsets. `root_class_error` sums independently indexed sorted classes with constant root counts. `class_budget` and `class_summable` supply the summable error. One takes the prime lists in the indicated interval and extends each by its last value for the monotonicity hypothesis. An empty class may use the constant $Y$. |
+| Proposition 7.2 and Corollary 7.3 | `retained_count` is the one-sided prefix inequality. The common support estimate and the channel law still need the polynomial input and selection argument. The third threshold in Section 7 can be dropped for this one-sided inequality, as the paper already observes. |
+| Theorem 8.1 | `schedule`, `nearby`, `oracle_use`, `forever`, `centres`, `doubled`, `obstruction` and `protected_masks` prove the analytic and uniform continuity assertions with gains. The existence statements use classical choice. Relative computability of the infinite procedure and decidability of its final reservoir are justified in the accompanying argument, outside formal recursion theory. |
+| Proposition 8.2 | Open. A finite set of good primes must give the second moment of the normalized, marked law through the full product modulus. The union bounds used for robustness cannot substitute for this product estimate. |
+| Lemma 8.3 and Corollary 8.4 | `private_supply`, `one_pivot`, `private_uniform`, `growing` and `robust`. The composite mask is the symmetric difference of the original two masks, hence lies in their union. The norm assertion uses `protected_masks` with zero prefix if a finite change can occur below the prefix. |
+| Proposition 9.1 | `collective` and `fourth_norm` prove the exact fibre and rational norm constraint. |
+| Theorem 9.2 | `verified` and `domain_iff` prove both directions. `descent_certificate`, `fourth_certificate` and `numerical` include the size and rational specialization statements. |
+| Theorem 9.3 and Corollary 9.4 | `independent` and `functional` work in `RatFunc ℚ`. Clearing denominators uses squares, so the parity argument is independent of the chosen presentation. |
+| Lemma 10.1 and Proposition 10.2 | `general_fibre`, `general_norm`, `inconsistent` and `whole_class` cover arbitrary finite families, including the degenerate case of an odd square relation. |
+| Theorem 10.3 | `general_frozen` proves the frozen implication. The classification through the Galois action and the positive random completion statements are open. |
+
+## Separate checks and reuse
+
+[Lean examples](../scripts/Examples.lean.in) and a [Python checker](../scripts/check_examples.py) tested the entire interval from 0 to 4096. Independent trial division gave [the same 2,981 acceptances and 1,116 rejections](diagnostics.json). The second checker verifies every label, height, cardinality and integer square. This finite test supplements the proof for every positive input.
+
+The [reuse log](reuse.json) records source commits and blobs. The price and diagonal arguments come from the sparse prime surgery project. `lower_order` also follows the first-power argument of [Mertens.lean](https://github.com/Vulkin-prog/sparse-prime-surgery-lean/blob/d0a39b93dac453718c332e159e683f47decd93b4/SparseSurgery/Mertens.lean). The dyadic shell comparison comes from the Bernoulli project. The calendar, exceptional set estimates and the theorem about rational centres are proved here.
+
+A full comparison of the positive completion theorem would need a substantial new probability and sieve library. The missing uniform estimates, the effective realization argument and the general Chebotarev input are separate projects beyond a few days at the present level of reuse. The strengthened deterministic branch is independently usable.

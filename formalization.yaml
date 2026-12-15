@@ -1,0 +1,75 @@
+version: v0.4
+project:
+  name: Selective normality and simultaneous unit oscillation
+  description: Exact fibres, polynomial norm factorization, numerical certificates and functional independence,
+    weighted thinning and simultaneous unit oscillation on sparse reservoirs.
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  responsible_maintainers:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.NT
+  - math.PR
+  - math.DS
+sources:
+- title: Selective normality and algebraic rigidity of multiplicative traces
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  id: https://doi.org/10.5281/zenodo.23318326
+  type: paper
+  relationship: formalizes
+  location: Sections 2, 7, 8, 9 and 10, including the algebraic branch of Theorems 1.2 and 10.3.
+  note: Partial. The oscillation result is proved for a uniformly continuous transformation. The computability
+    argument for the infinite calendar is given on paper. The positive completion and random moment arguments
+    are outside this comparison.
+  license: CC-BY-4.0
+automation:
+  methods:
+  - method: agent
+    framework: Codex
+    models:
+    - OpenAI GPT-6
+    tool_setup: Lean v4.37.0-rc2 with Mathlib at 0c200c9b54fe785fbaeea52be8f47c60245788bc. Source comparison,
+      proof construction and local replay.
+    prompting_notes: Prove the algebraic, private prime, thinning and obstruction results and check improvements.
+  notes: The formalization was developed with AI assistance at the author’s request. Author and maintainer
+    metadata identify the project owner. No personal verification of every proof by the author is claimed.
+review:
+  status: agent-reviewed
+  notes: See docs/findings.md for a result-by-result scope comparison and the scope of the computational
+    claims.
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  scope: The proof development and Solution. Deliberate statement holes occur only in Challenge and are
+    all named in comparator.json.
+fidelity:
+  divergences:
+  - Fibre statements use the sign quotient, with value zero at the origin. The prefix in the general
+    theorem is allowed to be shorter.
+  - The polynomial norm uses a square in the full quotient algebra. It permits repeated factors in the
+    forward direction.
+  - Certificates use distinct labels and satisfy a stronger bound with base four.
+  - The obstruction has unit oscillation for all three traces at once. Counts use integer endpoints.
+    Auxiliary changes may have counting function little-oh of square root.
+  - LocalMap is an explicit uniform modulus on sign sequences. Logical existence in Lean of a schedule
+    is separate from computability of the mathematical construction.
+related_formalizations:
+- id: https://github.com/Vulkin-prog/sparse-prime-surgery-lean/tree/d0a39b93dac453718c332e159e683f47decd93b4
+  relationship: adapts
+  note: 3 modules adapted. See docs/reuse.json for the precise file-level provenance.
+- id: https://github.com/Vulkin-prog/bernoulli-liouville-systems-lean/tree/d73f9f95ed22ead6939b90484bc8a2a03a5e50af
+  relationship: adapts
+  note: 1 modules adapted. See docs/reuse.json for the precise file-level provenance.

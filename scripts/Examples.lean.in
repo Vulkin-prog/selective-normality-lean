@@ -1,0 +1,11 @@
+import SelectiveNormality
+open SelectiveNormality
+
+/-- Print certificates as tab-separated lists of pairs, for independent checking.
+The correctness argument for the unbounded algorithm is in Descent. -/
+def main : IO Unit := do
+  for m in [0:4097] do
+    let C := solve m
+    let labels := ((C.image toLex).sort (· ≤ ·)).map ofLex
+    let code := String.intercalate " " (labels.map fun l => s!"{l.1},{l.2}")
+    IO.println s!"{m}\t{check m C}\t{code}"

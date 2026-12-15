@@ -1,0 +1,3900 @@
+{
+  "SelectiveNormality.Allowed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Model.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.Budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Surgery.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.Calendar": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Plans.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.Cert": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Model.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.EvenAt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/ResidueField.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.FiniteOutside": {
+    "axioms": [],
+    "file": "SelectiveNormality/FullMasks.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.Harmless": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Roots.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.Inert": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Model.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.Label": {
+    "axioms": [],
+    "file": "SelectiveNormality/Model.lean",
+    "kind": "abbrev"
+  },
+  "SelectiveNormality.LocalMap": {
+    "axioms": [],
+    "file": "SelectiveNormality/Replay.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.NormFixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Model.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.On": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SelectiveNormality/Model.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.Pivots": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Shoot.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.Plan": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Plans.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.Program": {
+    "axioms": [],
+    "file": "SelectiveNormality/Plans.lean",
+    "kind": "abbrev"
+  },
+  "SelectiveNormality.Protect": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Model.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.Residue": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/ResidueField.lean",
+    "kind": "abbrev"
+  },
+  "SelectiveNormality.Results.active_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.anisotropic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.approximate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.balance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.central_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.centre": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.centres": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.certificate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.chain_plans": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.check_spec": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.class_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.class_summable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.collective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.common_divides": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.count_tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.descent_certificate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.diagonal_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.diagonal_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.discarded": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.divisor_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.domain_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.doubled": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.eligible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.even_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.exact_multiple": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.exclusive_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.factor_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.finite_calendar": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.fixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.fixed_points": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.forever": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.fourth_certificate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.fourth_inert": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.fourth_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.free_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.full_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.functional": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.gap_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.general_fibre": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.general_frozen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.general_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.growing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.half_implies_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.harmless_of_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.inconsistent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.independent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.mask_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.mean_change": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.nearby": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.necessary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.new_stage": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.norm_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.norm_order": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.normalize": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.not_new": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.numerical": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.obstruction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.odd_inert": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.one_pivot": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.one_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.oracle_use": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.original_unique": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.pair_fibre": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.pair_frozen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.pair_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.part_compare": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.peak": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.pick_some": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.picked": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.plan_shot": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.private_supply": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.private_uniform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.protected_masks": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.protected_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.quarter": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.quotient": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.rank_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.rank_sharp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.repair_image": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.repeated_example": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.repel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.replay_tests": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.reserve_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.result_free": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.retained_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.rich_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.robust": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.root_class_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.root_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.schedule": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.separate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.separation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.sharp_two": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.shell_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.shift_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.short_toggle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.shrink": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.small_contribution": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.solve_steps": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.sparse_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.sparse_cutoffs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.sparse_rich": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.sparse_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.square_reduce": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.stays_nonsquare": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.thin_series": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.triple_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.truncate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.two_classes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.unbounded_prime_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.union_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.unpaid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.unused_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.verified": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.weighted_prefix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.whole_class": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.width_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Results.with_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.Rich": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Plans.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.Short": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Model.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.Signs": {
+    "axioms": [],
+    "file": "SelectiveNormality/Model.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.SmallAux": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Tail.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.Stage": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Plans.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.Test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Plans.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.Valid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Model.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.active": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Count.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.active_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Count.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.active_log": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Count.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.active_primes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Count.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.advance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Search.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.allowed_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Parity.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.allowed_of_avoids": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Parity.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.allowed_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Parity.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.allowed_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Parity.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.anisotropic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/HalfDegree.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.approximate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/HalfDegree.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.at_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/ResidueField.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.avg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Shoot.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.avg_bounded": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/FullMasks.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.avg_congr": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Plans.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.avoids": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Fibre.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.balance": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Balance.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.base_four": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Witness.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.both_inert": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Missing.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.budget_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Cost.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.budget_refl": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Cost.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.budget_symm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Cost.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.calendar_plan": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Calendar.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.central_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Cosets.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.centre": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Centre.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.centres": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Double.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.certificate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Descent.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.chain_plans": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Plans.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.charge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Surgery.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.charge_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Cost.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.check": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Search.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.check_spec": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Descent.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.classPrimes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Missing.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.class_budget": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Blocks.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.class_summable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Blocks.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.clean": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Toggle.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.clear_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Norm.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.collective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Exact.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.common_divides": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Peak.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.common_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Orders.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.conj_fibre": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SelectiveNormality/Cosets.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.coordinate_unit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Converse.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.coset_fibre": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Cosets.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.cost_above": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Cost.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.count_tail": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Tail.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.cover_hits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Count.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.degree_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Factor.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.degree_top": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Factor.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.descend": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Fibre.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.descent_certificate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Witness.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.diagonal_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Diagonal.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.diagonal_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Diagonal.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.diagonal_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Diagonal.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.discarded": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Private.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.divergent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Harmonic.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.divisor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/ResidueField.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.divisor_degree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/ResidueField.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.divisor_monic": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/ResidueField.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.divisor_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/ResidueField.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.domain_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Descent.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.doubled": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Double.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.eligible": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Exposure.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.embed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/ResidueField.lean",
+    "kind": "abbrev"
+  },
+  "SelectiveNormality.errors": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Surgery.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.even_constant": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Functions.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.even_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Functions.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.even_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Functions.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.even_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Functions.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.exact_multiple": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Factor.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.excludes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Functions.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.exclusive": {
+    "axioms": [],
+    "file": "SelectiveNormality/Model.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.exclusive_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Residues.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.exposed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Plans.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.face": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Calendar.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.factor_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Converse.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.factorial_on": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Balance.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.factorial_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Factorials.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.few_primes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Half.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.fibre_order": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Cosets.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.fifth": {
+    "axioms": [],
+    "file": "SelectiveNormality/Model.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.finish_six": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Descent.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.finite_calendar": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/FiniteCalendar.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.fixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Parity.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.fixedCount": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Cosets.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.fixed_at": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Diagonal.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.fixed_by_factors": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Fibre.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.fixed_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Cosets.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.fixed_points": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Cosets.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.fixed_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Cosets.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.flip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Surgery.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.flip_away": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Surgery.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.flip_price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Surgery.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.flip_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Surgery.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.flip_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Surgery.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.flips_commute": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Shoot.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.floor_cut": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Reserve.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.forever": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/FullMasks.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.fourth_certificate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Witness.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.fourth_inert": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Residues.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.fourth_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Exact.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.free_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Exposure.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.frontier": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Cost.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.frozen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Factor.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.full_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Cost.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.functional": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Functions.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.gap": {
+    "axioms": [],
+    "file": "SelectiveNormality/Factorials.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.gap_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Factorials.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.general_fibre": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Fibre.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.general_frozen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/OddClosure.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.general_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Fibre.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.giants": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Factorials.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.growing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Growing.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.halfCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/HalfTail.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.half_implies_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/HalfTail.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.harmless_of_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Tail.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.harmonicMass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Surgery.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.harmonic_floor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Reserve.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.high": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SelectiveNormality/Factorials.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.high_lt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Private.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.hits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Count.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.inconsistent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/OddClosure.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.independent": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Functions.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.landing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Shoot.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.lastRead": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Search.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.log_high": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Half.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.log_on": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Balance.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.log_solve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Half.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.lowerClass": {
+    "axioms": [],
+    "file": "SelectiveNormality/Missing.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.lower_order": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Reserve.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.lower_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Balance.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.mask": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/FullMasks.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.mask_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/FullMasks.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.mean_change": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Perturb.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.missing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Factorials.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.nearby": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Replay.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.necessary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Toggle.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.negative": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/ResidueField.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.new_stage": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Calendar.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.nextPrime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Search.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.next_some": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Search.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.no_fifth": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Descent.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.no_touch": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Perturb.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.norm_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Factor.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.norm_order": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Orders.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.norm_parity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Norm.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.normalize": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Factor.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.norms": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Norm.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.not_new": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Exposure.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.numerator": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Functions.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.numerical": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Witness.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.obstruction": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Obstruction.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.odd_inert": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/OddClosure.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.odd_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/OddClosure.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.one_pivot": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Private.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.one_sign": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SelectiveNormality/Parity.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.one_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/FiniteCalendar.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.oracle_use": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Replay.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.ord_dvd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Factorials.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.ord_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Orders.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.ord_self": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Orders.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.original": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Model.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.original_rigid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Residues.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.original_size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Witness.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.original_unique": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Exact.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.pair_fibre": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Exact.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.pair_frozen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Converse.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.pair_norm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Exact.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.part": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Dyadic.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.part_compare": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Dyadic.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.part_disjoint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Dyadic.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.part_shell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Dyadic.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.part_size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Dyadic.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.peak": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Peak.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.persist": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Plans.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.pick": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SelectiveNormality/Search.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.pick_some": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Search.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.picked": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Search.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.plan_shot": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Plans.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.point": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/ResidueField.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.point_root": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/ResidueField.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.pool": {
+    "axioms": [],
+    "file": "SelectiveNormality/Search.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.prefix_loss": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Half.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.price": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Surgery.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.price_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Cost.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.primeWeight": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Harmonic.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.private_supply": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Growing.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.private_uniform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Private.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.protected_masks": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Robust.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.protected_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Exposure.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.protects": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Fibre.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.quadratic_private": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Private.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.quarter": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Centre.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.quotient": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SelectiveNormality/Robust.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.rank_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Thinning.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.rank_sharp": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Thinning.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.rank_step": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Thinning.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.reading": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SelectiveNormality/Model.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.readings": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Model.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.repair_image": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Surgery.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.repeat_none": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Search.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.repeated": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Search.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.repeated_example": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Converse.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.repel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Shoot.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.replay_tests": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Replay.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.reserve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Factorials.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.reserve_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Reserve.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.residue_root": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Roots.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.restrict_mask": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/FullMasks.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.result": {
+    "axioms": [],
+    "file": "SelectiveNormality/Replay.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.result_at": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Replay.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.result_free": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Replay.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.retained_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Blocks.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.rich_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Exposure.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.rising": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Calendar.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.robust": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Robust.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.root_class_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Blocks.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.root_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Roots.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.root_positive": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Witness.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.run": {
+    "axioms": [],
+    "file": "SelectiveNormality/Replay.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.run_prefix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Replay.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.run_signs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Replay.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.scaled": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Norm.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.schedule": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Calendar.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.separate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/ResidueField.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.separation": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Shoot.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.sharp_two": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Witness.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.shell": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Harmonic.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.shell_comparison": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Harmonic.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.shell_disjoint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Dyadic.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.shell_floor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Parent.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.shell_info": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Dyadic.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.shell_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Harmonic.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.shift_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Factorials.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.shoot": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Shoot.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.short_toggle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Toggle.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.shot": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Shoot.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.shot_local": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Plans.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.shrink": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Toggle.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.signAt": {
+    "axioms": [],
+    "file": "SelectiveNormality/Model.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.sign_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Perturb.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.sign_square": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SelectiveNormality/Parity.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.single_order": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Orders.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.small_contribution": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Balance.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.small_from_original": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Residues.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.small_from_triple": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Residues.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.small_prefix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Obstruction.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.solve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Search.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.solve_steps": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Descent.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.sparse": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Dyadic.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.sparse_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Obstruction.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.sparse_cutoffs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Growing.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.sparse_rich": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Parent.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.sparse_test": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Parent.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.splits": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Fibre.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.sqrt_high": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/HalfTail.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.square_cancel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Toggle.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.square_order": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Orders.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.square_reduce": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Toggle.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.stays_nonsquare": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/ResidueField.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.sub_degree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/HalfDegree.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.symbol_product": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/OddClosure.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.telescope": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Tail.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.terminal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Search.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.thin_series": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Dyadic.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.thinning": {
+    "axioms": [],
+    "file": "SelectiveNormality/Dyadic.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.three_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Residues.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.toggle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Toggle.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.toggle_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Toggle.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.toggle_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Toggle.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.toggle_valid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Toggle.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.touched": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Roots.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.trace": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SelectiveNormality/Model.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.trace_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Fibre.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.triangle": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Cost.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.triple": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Model.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.triple_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Residues.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.truncate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Perturb.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.two_classes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Missing.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.two_sign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Exact.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.unbounded": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Exposure.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.unbounded_prime_mass": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Harmonic.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.union_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Roots.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.unpaid": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Reserve.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.unusedTheta": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Missing.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.unused_identity": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Reserve.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.unused_lower": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Missing.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.update_ok": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Descent.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.upperClass": {
+    "axioms": [],
+    "file": "SelectiveNormality/Missing.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.upper_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Balance.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.useful": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SelectiveNormality/Search.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.value": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "SelectiveNormality/Factorials.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.value_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Peak.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.value_eq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Peak.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.value_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Peak.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.verified": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Descent.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.weighted_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Peak.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.weighted_prefix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Thinning.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.whole_class": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/OddClosure.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.width": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/FullMasks.lean",
+    "kind": "def"
+  },
+  "SelectiveNormality.width_transfer": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Robust.lean",
+    "kind": "theorem"
+  },
+  "SelectiveNormality.with_error": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "SelectiveNormality/Half.lean",
+    "kind": "theorem"
+  }
+}

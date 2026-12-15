@@ -1,0 +1,22 @@
+{
+  "SelectiveNormality/Cost.lean": {
+    "git_blob": "502393682f3274a520f841f71a039fafa5cefb54",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/sparse-prime-surgery-lean/blob/d0a39b93dac453718c332e159e683f47decd93b4/SparseSurgery/Cost.lean"
+  },
+  "SelectiveNormality/Diagonal.lean": {
+    "git_blob": "30419bbf9c3896ebccd3e4e887ef9cd46206fdcf",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/sparse-prime-surgery-lean/blob/d0a39b93dac453718c332e159e683f47decd93b4/SparseSurgery/Diagonal.lean"
+  },
+  "SelectiveNormality/Harmonic.lean": {
+    "git_blob": "89736b9e89fbd6f55a4201f97dac72a641cb455b",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/bernoulli-liouville-systems-lean/blob/d73f9f95ed22ead6939b90484bc8a2a03a5e50af/BernoulliComponents/Harmonic.lean"
+  },
+  "SelectiveNormality/Surgery.lean": {
+    "git_blob": "6de0d5f92df8b716d6518e9f599958ce3459bd2b",
+    "license": "Apache-2.0",
+    "origin": "https://github.com/Vulkin-prog/sparse-prime-surgery-lean/blob/d0a39b93dac453718c332e159e683f47decd93b4/SparseSurgery/Surgery.lean"
+  }
+}
