@@ -1,0 +1,332 @@
+\documentclass[12pt,a4paper]{article}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\fi
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\ifdefined\pdfsuppressptexinfo\pdfsuppressptexinfo=15\fi
+\setlength{\emergencystretch}{2em}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[margin=28mm,headheight=15pt]{geometry}
+\usepackage{xcolor}
+\definecolor{sea}{HTML}{006D70}
+\definecolor{ink}{HTML}{193455}
+\usepackage[colorlinks=true,urlcolor=sea,citecolor=sea,linkcolor=ink,pdfauthor={Research note for Brice Pouly, drafted by OpenAI Codex},pdftitle={Unit oscillation and quadratic norms}]{hyperref}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Selective normality}\fancyhead[R]{\small\color{sea}Quadratic traces}
+\fancyfoot[C]{\small\thepage}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Pp}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\setP}{\mathcal P}
+\newcommand{\lam}{\lambda}
+\newcommand{\norm}[1]{\left\|#1\right\|}
+\newcommand{\ab}[1]{\left|#1\right|}
+\newcommand{\repo}{https://github.com/Vulkin-prog/selective-normality-lean}
+\newcommand{\file}[1]{\href{\repo/blob/c715659ad844c73a793c94d1f4e0fa0dd41e018d/SelectiveNormality/#1.lean}{\texttt{#1}}}
+\newcommand{\lean}[1]{{\color{sea}\small\textsf{Lean.}}\enspace #1}
+\setlength{\parskip}{.4em}
+\setlength{\parindent}{1.2em}
+\allowdisplaybreaks
+
+\newcommand{\NN}{\mathbb N}
+\newcommand{\ep}{\varepsilon}
+
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\D}{\mathcal D}
+\newcommand{\osc}{\operatorname{osc}}
+\newcommand{\doc}{\href{https://doi.org/10.5281/zenodo.23318326}{Pouly, \emph{Selective normality and algebraic rigidity of multiplicative traces}}}
+\begin{document}
+\begin{center}
+ {\Large\bfseries\color{ink} Unit oscillation and quadratic norms\par}
+ \medskip
+ {\small Research note for Brice Pouly \quad$\cdot$\quad Drafted by OpenAI Codex (GPT-6)}
+\end{center}
+
+\noindent Let $f$ be completely multiplicative with values in $\{-1,1\}$ on the positive integers. For $d\in\D=\{-1,-2,2\}$ define
+\[
+ Q_d(n)=n^2-d,\qquad M_{d,f}(N)=\frac1N\sum_{n=2}^{N+1}f(Q_d(n)).
+\]
+Write $\beta_A$ for the sign function negative at exactly the primes in $A$, and $\osc M=\limsup M-\liminf M$. The exclusive class for $d=-1,-2,2$ consists of the primes congruent to $5,3,7$ modulo eight, respectively.
+
+\begin{theorem}[One reservoir for three traces]\label{th:one}
+Fix a target $d_0\in\D$, a prefix $B\ge1$ and a rational $\ep>0$. Inside its exclusive class above $2B$ there is a decidable set $D$ satisfying
+\[
+ \sum_{p\in D}\frac1p=\infty,\qquad
+ \#(D\cap[1,x])\le\frac{13x}{\log x\,\log\log x}
+\]
+for all sufficiently large integers $x$. A single continuous, relatively computable transformation $f_*\mapsto f$ agrees with the input through $B$ and on $D$, with
+\[
+ \sum_{p\ {\rm prime},\ f(p)\ne f_*(p)}\frac1p<\ep.
+\]
+For every $d\in\D$, every $A\subseteq D$ and every prime set $C$ with counting function $o(\sqrt x)$,
+\begin{equation}\label{eq:one}
+ \osc_N M_{d,f\beta_A\beta_C}(N)\ \ge\ 1.
+\end{equation}
+The masks on $D$ preserve the two protected norms of $f$ and the prefix. Auxiliary changes within the exclusive class preserve these norms too.
+\end{theorem}
+
+Theorem 8.1 of \doc\ gives $1/2$ for the target trace with finite auxiliary changes. Corollary 8.4 permits $\sum_{p\in C}p^{-1/2}<\infty$. The gain comes from testing all rational centres. Continuity uses only a uniform bound on the input prefix needed at each stage. The sign choices themselves may depend on that prefix.
+
+\lean{\file{Obstruction}, \file{Robust}} prove the inequalities and the finite modulus. The computability argument on page~\pageref{sec:effective} is mathematical. The positive completion theorem is outside the scope of this note.
+
+\newpage
+\section{Half of the quadratic values supply a private prime}
+Index the $N$ values by $0\le i<N$, put $v_i=(i+2)^2-d$ and $V=(N+1)^2+2$. Let $G(K,R)$ count $i\ge R$ with some prime factor of $v_i$ exceeding $K$. The following estimate is uniform in both arguments.
+
+\begin{lemma}\label{lem:private}
+For $0\le b<1/2$ and all sufficiently large $N$, every pair of nonnegative integers $K,R$ satisfies
+\[
+ G(K,R)\ge bN-R-\#\{p\ {\rm prime}:2N+2<p\le K\}.
+\]
+In particular $G(K,R)\ge(1/2-o(1))N$ whenever $R=o(N)$ and $K=o(N\log N)$. Above $2N+2$ each such factor is simple and unique and divides no other value in the same prefix.
+\end{lemma}
+
+\begin{proof}
+Fix a prime $p$, and choose $k$ maximizing $\nu_p(v_k)$. For $i\ne k$, comparison with $v_k$ gives
+\[
+ \nu_p(v_i)\le\nu_p(|i-k|)+\nu_p(i+k+4).
+\]
+The first product over $i\ne k$ is $k!(N-1-k)!$, a divisor of $N!$. The second product divides the one with $k$ included, namely
+\[
+ \prod_{i=0}^{N-1}(i+k+4)=N!\binom{N+k+3}N.
+\]
+Each prime power in the factorial formula for the valuation of the binomial coefficient contributes either zero or one, and only powers up to $N+k+3\le V$ contribute. Hence both the binomial valuation and the omitted peak contribute at most $\log V$ each after multiplication by $\log p$. This proves, including at two,
+\begin{equation}\label{eq:peak}
+ \sum_{i<N}\nu_p(v_i)\log p\le 2\nu_p(N!)\log p+2\log V.
+\end{equation}
+
+If $d$ is nonsquare modulo $p$ the left side is zero. Write
+\[
+ U=\sum_{\substack{p\le N\\d\ {\rm nonsquare}\bmod p}}\nu_p(N!)\log p.
+\]
+For $K\ge N$ the sum of the lower bounds $\log v_i\ge 2\log(i+1)$ cancels the factorial terms in \eqref{eq:peak}. A site with a factor above $K$ can contribute at most $\log V$ above that cutoff. Thus
+\begin{equation}\label{eq:balance}
+ 2U\le (G(K,0)+2\pi(K))\log V .
+\end{equation}
+
+\newpage
+Let $\theta_d^-(x)$ be the sum of $\log p$ over primes up to $x$ at which $d$ is nonsquare. For $d=-1,-2,2$ the pairs of classes $3,7$ or $5,7$ or $3,5$ modulo eight, respectively, are included. The prime number theorem in these four fixed reduced classes gives, for any $b<\alpha<1/2$ and some $C$,
+\[
+ \theta_d^-(x)\ge \alpha x-C \qquad(x\ge 1).
+\]
+In fact only two classes are required for each $d$. Counting the first power in the factorial valuation gives
+\[
+ U\ \ge\ \sum_{i=1}^N\theta_d^-(N/i)
+ \ \ge\ \alpha N\log N-CN .
+\]
+In \eqref{eq:balance} take $K=2N+2$. Since $\log V\le 2\log N+\log 6$ and $\pi(2N+2)=o(N)$, we obtain $G(2N+2,0)\ge bN$ eventually.
+
+Two factors above this threshold would have product greater than $V$, even if equal. A prime dividing two distinct values divides $(i-k)(i+k+4)$, whose factors are nonzero and smaller in absolute value than that prime. This proves privacy. Raising the threshold loses at most one site per newly excluded prime, by the same argument. Removing $R$ sites costs at most $R$. Finally $\pi(K)=o(N)$ follows by considering $K<N$ and $N\le K=o(N\log N)$ separately.
+\end{proof}
+
+\lean{\file{Peak}, \file{Balance}, \file{Reserve}, \file{Private}, \file{Growing}} use no prime theorem with growing modulus.
+
+\subsection*{The cost of one test}
+Fix a real centre $a$ and a mask on already exposed primes. At sites with a private prime above $\tau N$, $\tau\ge4$, one may prescribe either sign. Choose $N$ so large that every pivot exceeds every previously protected integer. Each selected prime is used only at its site. The two attainable means differ by exactly $2G(\lfloor\tau N\rfloor,0)/N$. One of them is at distance at least $G(\lfloor\tau N\rfloor,0)/N$ from $a$. The reciprocal cost is at most $1/\tau$.
+
+The prescription concerns just one trace. A change can affect the other two traces at this scale. Earlier tests on \emph{all} traces were frozen by integer height, so this poses no conflict.
+
+\lean{\file{Shoot}, \file{Plans}} give the two means and an input-independent upper bound on the coordinates read.
+
+\newpage
+\section{The order of the choices}
+Fix a parent set $S$ of primes of divergent reciprocal sum. For now the only requirement on $S$ is that every tail contain a finite block of mass at least one. We obtain $D\subseteq S$ and a transformation with \eqref{eq:one} for every finite $C$. We assume neither regularity of $S$ nor computability for this existence statement.
+
+\subsection*{Planning the stages}
+Take a listing $a_0,a_1,\ldots$ of the rationals. Begin with $X_0=B$ and $E_0=\varnothing$. At stage $j\ge0$, add a finite block of $S$ above $2X_j$ of mass at least one, giving $E_{j+1}$. Choose $L>X_j$ large enough to put all of $E_{j+1}$ below $2L$. The finite task list is
+\[
+ d\in\D,\qquad P\subseteq E_{j+1}\cup\{0,\ldots,j\},
+ \qquad i\in\{0,\ldots,j\}.
+\]
+Nonprime coordinates of a mask are immaterial. For each task arrange a size $N>j$ at which the mean for that trace and mask has distance at least
+\[
+ \tfrac12-\frac1{j+1}
+\]
+from $a_i$. Use the single-test construction of page~\pageref{eq:balance} and the following page. Keep the total cost below or equal to $\ep/2^{j+2}$ by splitting the budget over the list. After each test raise the protected height to include $V=(N+1)^2+2$. At the end of the list call the final bound $2X_{j+1}$, rounding up to an even integer.
+
+\subsection*{Applying the plan}
+All sizes and pivot lists are chosen without inspecting the source. At a task, temporarily multiply the current source by $\beta_P$, determine which branch is suitable, and apply the corresponding changes to the source itself. Each new pivot exceeds the previous protected height. It also divides a value at most the next protected height. Thus at each stage the changed primes are in $(2L,2X_{j+1}]$. These intervals are disjoint and miss the whole of
+\[
+ D=\bigcup_{j\ge0}E_j.
+\]
+The total cost is at most $\ep/2$, and every integer through $B$ is fixed. The mass in $E_j$ is at least $j$.
+
+\lean{\file{FiniteCalendar}, \file{Calendar}, \file{Exposure}} carry the finite list, budgets and disjointness through the induction.
+
+\newpage
+\section{A countable family of forbidden intervals}\label{sec:effective}
+Consider a mask supported in $D$ with any finite set of exceptions. Once all exceptions are at most $j$, the restriction of the mask to $E_{j+1}\cup[0,j]$ is on the task list. Every later exposure is above $2X_{j+1}$. No later modification of the base can affect the witness either. Thus for any fixed $i$ and $d$, at all sufficiently late stages there exists $N>j$ such that the final masked mean $v_N$ satisfies
+\[
+ |v_N-a_i|\ge\tfrac12-\frac1{j+1}.
+\]
+
+Write $\ell=\liminf v_N$, $u=\limsup v_N$. If $u-\ell<1$, there is a rational $a_i$ strictly between $u-1/2$ and $\ell+1/2$. Choose $\eta>0$ smaller than half its distance to both endpoints. For every sufficiently large $N$,
+\[
+ a_i-\tfrac12+\eta<v_N<a_i+\tfrac12-\eta.
+\]
+The test for this single $i$ gives a contradiction. Every assertion about the eventual mask is made after constructing the schedule. No exceptional set depends on an uncountable choice of signs.
+
+\subsection*{Finite use and effectiveness}
+The output through $n$ is determined after $n$ stages by the input through $2X_n$. Indeed, $X_n\ge n$, each decision up to that stage uses only integers up to the corresponding protected height, and all subsequent values through $2X_n$ are frozen. This proves a uniform modulus of continuity.
+
+With a decidable parent, one may enumerate each block in increasing order until its mass reaches one. Take an effective listing of $\QQ$, integer $\tau$ satisfying the finite budget, and search successively over $N$ for the required count and height inequalities. Every comparison in the search uses integers or rational numbers. Lemma~\ref{lem:private} proves termination without an effective prime number theorem. For the sign decision, test the plus inequality first, taking the minus branch if that inequality fails. All sample means are rational. To decide membership of $p$ in $D$, stop when $2X_j\ge p$ and inspect $E_j$.
+
+\lean{\file{Replay}, \file{FullMasks}, \file{Double}} establish the finite modulus and oscillation. The last paragraph explains how to realize the existential choices by algorithms. No Lean recursion-theoretic assertion about the full infinite procedure is made.
+
+\newpage
+\section{An explicit sparse parent}
+Fix the exclusive class $a$ modulo eight for $d_0$. Let $P_n$ consist of its primes in $(2^n,2^{n+1}]$. Write $b_n=1+\lfloor\log_2 n\rfloor$ for $n\ge1$ and $b_0=1$. Keep the first $\lfloor |P_n|/b_n\rfloor$ primes of $P_n$ to form $D_n$. We use $S=\bigcup_n D_n$ as parent.
+
+\subsection*{The sum of reciprocals}
+The prime number theorem for this fixed class gives
+\[
+ 2^{-n}\sum_{p\in P_n}\log p\longrightarrow \tfrac14.
+\]
+The left side is at most $2(n+1)\log 2\sum_{p\in P_n}1/p$. The floor used for the retained size gives
+\[
+ \sum_{p\in P_n}\frac1p
+ \le 2 b_n\left(\sum_{p\in D_n}\frac1p+2^{-n}\right).
+\]
+The positive decreasing series with terms $1/(nb_n)$ diverges by condensation, since $b_{2^k}=k+1$. The error $2^{-n}$ is summable. The disjoint $D_n$ therefore supply the required blocks.
+
+\subsection*{The upper count}
+At an integer $x>1$ count all primes up to $\sqrt x$ trivially. For the rest, include every whole shell with $2^n\le x$ and $x<(2^{n+1})^2$. Even the last shell is contained in $[1,2x]$. Since $n+1\le2^{b_n}$,
+\[
+ \log\log x\le\log(2(n+1)\log2)\le 3 b_n .
+\]
+The retained count in these shells times $\log\log x$ is at most $3\pi(2x)$ for large $x$. Multiplication by $\log x$ gives at most $12x$ eventually. The omitted small range costs at most another $x$, since $(\log x)^4\le x$ eventually. The upper bound passes to every subset.
+
+This construction has a finite membership test by shell index. Its sole use here is for the obstruction. It makes no claim about the precise iterated-rank asymptotics in Section~6 of the source.
+
+\lean{\file{Harmonic}, \file{Dyadic}, \file{Parent}, \file{Count}, \file{Obstruction}} supply the specialization, including the constant $13$.
+
+\newpage
+\section{Allowing further sparse changes}
+Let $C$ be any set of primes with $\#(C\cap[1,x])=o(\sqrt x)$. In the proof we only require
+\[
+ H(k)=\#(C\cap[1,(k+1)^2+2])=o(k).
+\]
+Fix $M\ge1$ so that $H(k)\le k$ for $k\ge M$. Given any finite list $p_1<\cdots<p_s$ in $C$ above $(M+1)^2+2$, put $k_i=\lfloor\sqrt{p_i}\rfloor$. Then $M\le k_i$ and $i\le H(k_i)\le k_i$. Hence
+\[
+ \sum_{i=1}^s\frac1{p_i}\le\sum_{i=1}^s\frac4{(M+i)^2}
+ \le\frac4M-\frac4{M+s}.
+\]
+The condition $\sum_{p\in C}1/\sqrt p<\infty$ of Corollary 8.4 implies $H(k)=o(k)$ by separating any fixed finite set and using $\sqrt{(k+1)^2+2}\le3k$ for $k\ge1$ on the rest.
+
+\subsection*{Uniform error after truncation}
+Write the combined mask as a single set $A'\subseteq D\cup C$ using symmetric difference. Retain $A'\cap(D\cup[1,T])$. A removed prime $p$ matters in a prefix of size $N$ only if $p\le V$. At most two roots modulo $p$ give at most $2(N/p+1)$ affected arguments. The two means therefore differ by at most
+\[
+ 4\sum_{\substack{p\in C\\T<p\le V}}\frac1p+\frac{4H(N)}N .
+\]
+First choose $T$ to make the first term small uniformly by the preceding bound. Then the second term is small for all large $N$. At eventual uniform distance $\delta$ the oscillations differ by at most $2\delta$. Apply the finite exception result and let $\delta$ decrease to zero. This proves \eqref{eq:one}.
+
+For perspective, the primes of ranks $\lceil j^2\log j\rceil$ for $j\ge3$ have size asymptotic to $2j^2(\log j)^2$ by the prime number theorem. Their counting function is $o(\sqrt x)$, but their reciprocal square roots are not summable. This example, outside the Lean proof, separates the two conditions.
+
+\lean{\file{Roots}, \file{Tail}, \file{HalfTail}, \file{Perturb}, \file{Robust}} give the counting hypothesis and both comparisons.
+
+\newpage
+\section{Exact fibres and a shorter prefix}
+For a sign quotient $u$, we put $u(0)=0$ and evaluate rational numbers by the product of the signs of absolute numerator and denominator. For a finite family $D'$ of nonsquare integers, suppose $B\ge2$ and $|e|\le B$ for all $e\in D'$. The conditions on $u$ are that it equal one through $B$ on the positive integers and on all positive values of $n^2-e$, $n\in\ZZ$, $e\in D'$.
+
+\begin{theorem}
+The free prime coordinates are exactly the primes $p>B$ at which every $e\in D'$ is nonsquare. Such a quotient is trivial on every nonzero absolute rational norm for a discriminand in the square class of any odd product from $D'$.
+\end{theorem}
+\begin{proof}
+If $e$ is square modulo $p>B$, choose the absolute centred representative $r$ of a root. Then $1\le r\le(p-1)/2$. We have $r^2-e=pc$. The integer $c$ cannot vanish, and $r^2-e>-p$, so $c>0$. The upper bound gives
+\[
+ 4pc\le (p-1)^2+4(p-1)<2p^2.
+\]
+Every prime factor of $c$ either divides the prescribed trace value and is thus a root prime, or lies within the protected prefix. Induction on $p$ therefore gives $u(c)=1$ and $u(p)=1$.
+
+Conversely no free prime divides a trace value. At every such prime an odd product of the discriminands is nonsquare, by multiplication of quadratic characters. Each nonzero $a^2-eb^2$ has even valuation there. Indeed for integral coordinates, divisibility forces both coordinates to be divisible by the prime, after which one can remove its square. Clear rational denominators and absorb rational square factors into $b$. This proves the norm assertion. If an odd product is itself a square, there are no free primes.
+\end{proof}
+
+For the original protected pair one can discard the lower bound on $B$. The quotient at two is fixed by either $1^2+1$ or $2^2-2$, one of which is always protected. Quadratic reciprocity gives the exclusive classes on page one. This proves the last claim of Theorem~\ref{th:one} by applying the criterion to the mask quotient.
+
+\lean{\file{Centre}, \file{Fibre}, \file{Exact}, \file{OddClosure}} separate the general prefix bound from the small exceptional cases.
+
+\newpage
+\section{Polynomial norms by a dimension count}
+Here is an extension of Proposition 2.2. It separates squarefreeness of the input from the direction of the implication.
+
+\begin{theorem}
+Let $d\in\QQ$ be nonsquare and $P\in\QQ[T]$ monic. If $d$ has a square root in $\QQ[T]/(P)$ then $\deg P=2n$ is even and
+\[
+ P=U^2-dV^2,\quad \deg U,\deg V\le n,\quad [T^n]U=1,\quad [T^n]V=0.
+\]
+For squarefree $P$ the converse holds for any representation as a polynomial norm.
+\end{theorem}
+
+\begin{proof}
+Write $m=\deg P$, $n=\lfloor m/2\rfloor$ and let $z$ denote the given root in the quotient. The linear map
+\[
+ (A,B)\longmapsto A-zB\bmod P,\qquad \deg A,\deg B\le n
+\]
+has domain dimension $2n+2>m$ and codomain dimension $m$. Choose a nonzero pair in its kernel. Then $P$ divides $A^2-dB^2$, a nonzero polynomial by comparison of leading coefficients and the nonsquareness of $d$. Its degree is at most $2n$. Thus $m=2n$ and $A^2-dB^2=rP$ with $r\in\QQ^\times$.
+
+For $a=[T^n]A$, $b=[T^n]B$, comparison at degree $2n$ gives $r=a^2-db^2$. Set
+\[
+ U=\frac{aA-dbB}{r},\qquad V=\frac{aB-bA}{r}.
+\]
+Their leading coefficients at degree $n$ are $1,0$ and their norm is $P$.
+
+If $P=A^2-dB^2$ is squarefree, any irreducible dividing both $P$ and $B$ divides $A$, so its square divides $P$, a contradiction. Thus $B$ has an inverse modulo $P$ and $A/B$ gives the required root.
+\end{proof}
+
+For $P=T^2$ the forward implication is still valid. The converse fails since $P$ is the norm of $T$, whereas any square root of $d$ modulo $T^2$ would give one in $\QQ$ at zero. For a monic irreducible $P$ containing the quadratic field in its root field, the quotient hypothesis holds directly. The exact fibre now freezes all the nonzero rational specializations in the protected classes.
+
+\lean{\file{HalfDegree}, \file{Factor}, \file{Converse}} work over $\QQ$ with no choice of a splitting field.
+
+\newpage
+\section{A certificate with base four}
+Put $D_0=\{-2,2,3\}$. A reading is a pair $(r,e)$ with $r\ge1$, $e\in D_0$ and $r^2-e>0$. The only primes at which all three discriminands are nonsquare are $p\equiv5\bmod 24$, by quadratic reciprocity. Write $S_5$ for this set.
+
+\begin{theorem}
+A positive integer $m$ admits a finite set of distinct readings $C$ for which $m\prod_{(r,e)\in C}(r^2-e)$ is a square if and only if its valuations on $S_5$ are even. A deterministic algorithm achieves
+\[
+ 4^{|C|}\le 2m,\qquad r\le \max(2,\lfloor(m-1)/2\rfloor).
+\]
+The multiplier $2$ is sharp for this base.
+\end{theorem}
+
+\begin{proof}
+No prime in $S_5$ divides any reading. This proves necessity. For sufficiency, remove a square prime factor if there is one. The new integer is at most $m/4$ and the same certificate works. At a squarefree stage with a prime $p\ge5$, the parity hypothesis excludes $S_5$. Choose a centred root as above, for any one of the three discriminands that is a square. Now
+\[
+ 4pc=4(r^2-e)\le(p-1)^2+8<p^2.
+\]
+Replace $m$ by $m'=c(m/p)<m/4$. Since $pc$ is a reading, the parity condition persists. Toggle the label $(r,e)$ in the certificate of $m'$. This is valid since $m(pc)=p^2m'$, and erasing two copies only removes a square. Toggling adds at most one label, and the claimed height is increasing in $m$.
+
+At squarefree inputs dividing six, take no label for $1$ and the single labels $(2,2),(1,-2),(2,-2)$ for $2,3,6$, respectively. The bound follows by induction, with equality at $m=2$ where the empty set cannot work.
+\end{proof}
+
+For $m=709$ the four labels are $(2,2),(3,-2),(49,3),(278,3)$ and the positive square root $1\,700\,182$. The driver and an independent checker agreed on every input from $0$ through $4096$, rejecting zero as required.
+
+\lean{\file{Search}, \file{Descent}, \file{Witness}} give the executable solver, its correctness for all inputs, and the rational norm application.
+
+\newpage
+\section{Numerical identities and functional independence}
+For $t=x/y\in\QQ$ with $y>0$, the primes in $S_5$ are inert for $-3$, hence $m=x^2+3y^2$ has even valuations there. Write $R$ for the product in the preceding certificate, so $mR=z^2$. Then
+\[
+ t^2+3=\left(\frac{z}{yR}\right)^2 R .
+\]
+This pointwise identity cannot arise from a fixed product of function field norms, even if constants and arbitrary rational function squares are allowed.
+
+For rational $s$, put $P_s=(T+s)^2+3$. In the residue field $\QQ(\sqrt{-3})$ none of $-2,2,3$ becomes square. A square lying in $\QQ$ is either a rational square or $-3$ times one, by comparing coefficients of $\sqrt{-3}$. Consequently every nonzero $A^2-eB^2$ for $A,B\in\QQ(T)$ and $e\in D_0$ has even order at $P_s$. Indeed one can clear denominators by a square and repeatedly remove common factors of $P_s$ from the coordinates. The polynomials $P_s$ are distinct monic irreducibles. A nonempty finite product over distinct $s$ has odd order at every included factor. This proves independence modulo the group generated by constants, squares and the three norm groups.
+
+\lean{\file{ResidueField}, \file{Orders}, \file{Functions}} give the result for arbitrary finite products.
+
+\subsection*{Two additional finite improvements}
+For a homomorphism $\phi:G\to A$ from a finite group and a subgroup $H\le G$, it suffices that $c\in A$ commute with $\phi(G)$ in the coset identity of Lemma~2.3. For each coset $xH$, fixing it requires $g=xhx^{-1}$. Thus its contribution above $c$ is the size of the fibre of $\phi|_H$ at $c$. Summing gives $|G|/|\phi(H)|$ when $c\in\phi(H)$ and zero otherwise.
+
+In Lemma~7.1 let the subinterval start after rank $r$ in a root class. The discrepancy through its first $k$ ranks equals
+\[
+ \frac{(r\bmod j)-((r+k)\bmod j)}j .
+\]
+It has absolute value at most $1-1/j$. Partial summation gives the same factor times the first weight. Taking $r=0$, $k=j-1$ and unit weights proves sharpness for decreasing weights in the weak sense. The weighted root bound is therefore $(1-1/j)(\deg P_i)C_j/Y_j$.
+
+\lean{\file{Cosets}, \file{Thinning}, \file{Blocks}} include the centrality hypothesis, offsets and summability of the errors.
+\end{document}

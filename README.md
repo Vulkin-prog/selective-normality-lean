@@ -4,6 +4,8 @@ Lean 4.37.0-rc2 development for Brice Pouly’s [Zenodo article](https://doi.org
 
 The [research log](docs/findings.md) tracks all 29 printed results, proposed improvements, proof boundaries and tests. In particular, the development proves simultaneous oscillation at least one on all three quadratic traces for a common sparse reservoir, with a stronger robustness theorem. It also gives a sharper executable descent and a polynomial norm criterion.
 
+[Unit oscillation and quadratic norms](docs/unit-oscillation.pdf) gives the arguments with links to the [proof revision](https://github.com/Vulkin-prog/selective-normality-lean/tree/c715659ad844c73a793c94d1f4e0fa0dd41e018d) and a separate computability argument. The [TeX source](docs/unit-oscillation.tex) is included.
+
 ## Reproduction
 
 Use the [pinned toolchain](lean-toolchain) and [manifest](lake-manifest.json).
